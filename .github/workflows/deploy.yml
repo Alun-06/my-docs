@@ -24,3 +24,4 @@ jobs:
         with:
           branch: gh-pages
           folder: site
+          git-config-email: Alun-06@users.noreply.github.com
